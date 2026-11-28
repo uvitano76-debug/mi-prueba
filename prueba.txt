@@ -1,0 +1,2 @@
+Archivo de prueba para crear un commit.
+Fecha: 2026-11-28
